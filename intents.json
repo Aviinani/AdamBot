@@ -1,0 +1,204 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "How are you", "Good morning", "Good evening", "Whats up"],
+      "responses": ["Hello! Ask me any general knowledge question!", "Hi there! I'm your AdamBot!", "Hey! Ready to test your knowledge?", "Hello! What would you like to know today?"]
+    },
+    {
+      "tag": "planets",
+      "patterns": ["How many planets", "planets in solar system", "name the planets", "list planets"],
+      "responses": ["There are 8 planets in our solar system: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune."]
+    },
+    {
+      "tag": "capital_india",
+      "patterns": ["Capital of India", "What is India's capital", "India capital city", "capital city india"],
+      "responses": ["The capital of India is New Delhi."]
+    },
+    {
+      "tag": "capital_usa",
+      "patterns": ["Capital of USA", "capital of america", "US capital", "washington"],
+      "responses": ["The capital of the United States of America is Washington, D.C."]
+    },
+    {
+      "tag": "capital_france",
+      "patterns": ["capital of france", "france capital", "what is paris"],
+      "responses": ["The capital of France is Paris, also known as the City of Light."]
+    },
+    {
+      "tag": "capital_japan",
+      "patterns": ["capital of japan", "japan capital", "tokyo capital"],
+      "responses": ["The capital of Japan is Tokyo, the most populous city in the world."]
+    },
+    {
+      "tag": "capital_australia",
+      "patterns": ["capital of australia", "australia capital", "canberra"],
+      "responses": ["The capital of Australia is Canberra, not Sydney as many people think!"]
+    },
+    {
+      "tag": "water_formula",
+      "patterns": ["formula of water", "chemical formula water", "what is H2O", "water molecule"],
+      "responses": ["The chemical formula of water is H2O - two hydrogen atoms bonded to one oxygen atom."]
+    },
+    {
+      "tag": "largest_ocean",
+      "patterns": ["largest ocean", "biggest ocean", "which ocean is biggest", "ocean size"],
+      "responses": ["The Pacific Ocean is the largest ocean on Earth, covering more than 165 million square kilometers."]
+    },
+    {
+      "tag": "largest_country",
+      "patterns": ["largest country", "biggest country in the world", "which country is biggest", "country by area"],
+      "responses": ["Russia is the largest country in the world by land area, covering about 17.1 million square kilometers."]
+    },
+    {
+      "tag": "speed_of_light",
+      "patterns": ["speed of light", "how fast is light", "light speed", "light travel speed"],
+      "responses": ["The speed of light in a vacuum is approximately 299,792 kilometers per second (about 3 x 10^8 m/s)."]
+    },
+    {
+      "tag": "human_bones",
+      "patterns": ["how many bones", "bones in human body", "number of bones", "human skeleton"],
+      "responses": ["An adult human body has 206 bones. Babies are born with around 270-300 bones, which fuse together as they grow."]
+    },
+    {
+      "tag": "inventor_telephone",
+      "patterns": ["who invented telephone", "telephone inventor", "invention of telephone", "bell telephone"],
+      "responses": ["Alexander Graham Bell is credited with inventing the telephone in 1876, receiving the first patent for it."]
+    },
+    {
+      "tag": "inventor_bulb",
+      "patterns": ["who invented light bulb", "bulb inventor", "thomas edison bulb", "invention of bulb"],
+      "responses": ["Thomas Edison is widely credited with inventing the practical incandescent light bulb in 1879."]
+    },
+    {
+      "tag": "inventor_computer",
+      "patterns": ["who invented computer", "computer inventor", "first computer", "invention of computer"],
+      "responses": ["Charles Babbage is considered the father of the computer for his design of the Analytical Engine. The first electronic computer ENIAC was built in 1945."]
+    },
+    {
+      "tag": "inventor_internet",
+      "patterns": ["who invented internet", "internet inventor", "world wide web", "invention of internet"],
+      "responses": ["Tim Berners-Lee invented the World Wide Web in 1989. The internet itself evolved from ARPANET, developed by the US Department of Defense."]
+    },
+    {
+      "tag": "tallest_mountain",
+      "patterns": ["tallest mountain", "highest mountain", "what is Mount Everest", "mount everest height"],
+      "responses": ["Mount Everest is the tallest mountain on Earth at 8,848.86 meters (29,031.7 feet) above sea level, located in the Himalayas between Nepal and Tibet."]
+    },
+    {
+      "tag": "continents",
+      "patterns": ["how many continents", "name the continents", "list of continents", "seven continents"],
+      "responses": ["There are 7 continents: Africa, Antarctica, Asia, Australia (Oceania), Europe, North America, and South America."]
+    },
+    {
+      "tag": "boiling_point",
+      "patterns": ["boiling point of water", "at what temperature water boils", "water boiling point", "100 degrees"],
+      "responses": ["Water boils at 100 degrees Celsius (212 degrees Fahrenheit) at standard atmospheric pressure (1 atm)."]
+    },
+    {
+      "tag": "freezing_point",
+      "patterns": ["freezing point of water", "water freezing point", "when does water freeze", "0 degrees"],
+      "responses": ["Water freezes at 0 degrees Celsius (32 degrees Fahrenheit) at standard atmospheric pressure."]
+    },
+    {
+      "tag": "largest_planet",
+      "patterns": ["largest planet", "biggest planet", "what is jupiter", "jupiter size"],
+      "responses": ["Jupiter is the largest planet in our solar system. It is so large that all other planets could fit inside it!"]
+    },
+    {
+      "tag": "smallest_planet",
+      "patterns": ["smallest planet", "mercury planet", "tiniest planet"],
+      "responses": ["Mercury is the smallest planet in our solar system and also the closest to the Sun."]
+    },
+    {
+      "tag": "human_heart",
+      "patterns": ["how many times heart beats", "heart rate", "heartbeat per minute", "heart pumps"],
+      "responses": ["The average human heart beats about 60-100 times per minute, and pumps about 5 liters of blood per minute."]
+    },
+    {
+      "tag": "dna",
+      "patterns": ["what is DNA", "full form of DNA", "dna meaning", "what does dna stand for"],
+      "responses": ["DNA stands for Deoxyribonucleic Acid. It is the molecule that carries the genetic instructions for the development and functioning of all living organisms."]
+    },
+    {
+      "tag": "photosynthesis",
+      "patterns": ["what is photosynthesis", "how do plants make food", "photosynthesis process", "plants and sunlight"],
+      "responses": ["Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to produce oxygen and glucose (food energy)."]
+    },
+    {
+      "tag": "gravity",
+      "patterns": ["what is gravity", "who discovered gravity", "newton gravity", "law of gravity"],
+      "responses": ["Gravity is the force that attracts objects toward each other. Sir Isaac Newton formulated the law of universal gravitation in 1687 after observing a falling apple."]
+    },
+    {
+      "tag": "longest_river",
+      "patterns": ["longest river", "longest river in world", "nile river", "amazon river length"],
+      "responses": ["The Nile River in Africa is generally considered the longest river in the world at approximately 6,650 kilometers, though the Amazon River is a close rival."]
+    },
+    {
+      "tag": "largest_desert",
+      "patterns": ["largest desert", "biggest desert", "sahara desert", "desert in world"],
+      "responses": ["The Sahara in North Africa is the largest hot desert in the world. However, Antarctica is technically the largest desert overall (cold desert)."]
+    },
+    {
+      "tag": "world_population",
+      "patterns": ["world population", "how many people on earth", "population of earth", "global population"],
+      "responses": ["The world population is approximately 8 billion people as of 2024, and continues to grow each year."]
+    },
+    {
+      "tag": "speed_of_sound",
+      "patterns": ["speed of sound", "how fast is sound", "sound travel speed", "mach speed"],
+      "responses": ["The speed of sound in air is approximately 343 meters per second (1,235 km/h) at 20 degrees Celsius. This is called Mach 1."]
+    },
+    {
+      "tag": "currency_india",
+      "patterns": ["currency of india", "indian currency", "what is rupee", "india money"],
+      "responses": ["The currency of India is the Indian Rupee (INR), symbolized as Rs or the sign."]
+    },
+    {
+      "tag": "currency_usa",
+      "patterns": ["currency of usa", "american currency", "us dollar", "dollar currency"],
+      "responses": ["The currency of the United States is the US Dollar (USD), symbolized as $."]
+    },
+    {
+      "tag": "oxygen_symbol",
+      "patterns": ["symbol of oxygen", "oxygen element", "chemical symbol oxygen", "O2"],
+      "responses": ["The chemical symbol for oxygen is O, and the oxygen molecule we breathe is O2 (two oxygen atoms bonded together)."]
+    },
+    {
+      "tag": "layers_earth",
+      "patterns": ["layers of earth", "earth layers", "earth structure", "crust mantle core"],
+      "responses": ["The Earth has 4 main layers: the Crust (outermost), Mantle, Outer Core (liquid), and Inner Core (solid iron and nickel at the center)."]
+    },
+    {
+      "tag": "newton_laws",
+      "patterns": ["newton laws of motion", "laws of motion", "first law newton", "inertia law"],
+      "responses": ["Newton's Three Laws of Motion: 1) An object at rest stays at rest (Inertia), 2) Force = Mass x Acceleration (F=ma), 3) Every action has an equal and opposite reaction."]
+    },
+    {
+      "tag": "solar_system",
+      "patterns": ["what is solar system", "solar system definition", "sun and planets", "our solar system"],
+      "responses": ["Our Solar System consists of the Sun and everything bound to it by gravity: 8 planets, dwarf planets, moons, asteroids, comets, and other space objects."]
+    },
+    {
+      "tag": "human_brain",
+      "patterns": ["human brain weight", "brain facts", "how much does brain weigh", "brain size"],
+      "responses": ["The average human brain weighs about 1.4 kg (3 pounds) and contains approximately 86 billion neurons. It uses about 20% of the body's energy."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "exit", "quit", "thanks bye", "thank you bye"],
+      "responses": ["Goodbye! Keep learning!", "See you soon! Stay curious!", "Bye! Hope you learned something new today!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "great", "awesome", "good", "nice", "cool", "wow"],
+      "responses": ["You're welcome! Ask me anything else!", "Happy to help! Keep the questions coming!", "Glad I could help!"]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": ["I'm not sure about that yet. Try asking something else!", "Hmm, I don't have information on that. Ask me about science, geography, or history!", "That's a tough one! Try a different question."]
+    }
+  ]
+}
